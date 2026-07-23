@@ -302,36 +302,44 @@ body {
 </footer>
 
     <!-- Scripts -->
-    <script>
-        async function fetchServerStatus() {
-            try {
-                const response = await fetch('https://servers-frontend.fivem.net/api/servers/single/ovzbz7');
-                const data = await response.json();
-                if (data && data.Data) {
-                    document.getElementById('server-status').innerHTML = "Online";
-                    document.getElementById('server-status').classList.add("online");
-                    document.getElementById('player-count').innerHTML = `Players Online: ${data.Data.players.length}/${data.Data.sv_maxclients}`;
-                    const button = document.getElementById('status-button');
-                    button.classList.remove('offline');
-                    button.classList.add('online');
-                    button.innerHTML = "Spil Nu";
-                    button.href = "https://cfx.re/join/ovzbz7"; // Link for the server to play now
-                } else {
-                    throw new Error("No data");
-                }
-            } catch (error) {
-                document.getElementById('server-status').innerHTML = "Offline";
-                document.getElementById('server-status').classList.add("offline");
-                document.getElementById('player-count').innerHTML = "";
-                const button = document.getElementById('status-button');
-                button.classList.remove('online');
-                button.classList.add('offline');
-                button.innerHTML = "Utilgængelig"; // Offline status message
-                button.href = "#"; // Don't link if offline
-            }
+<!-- Scripts ONLINE STATUS-->
+<script>
+    // Toggle server:
+    const SERVER_ONLINE = true; // true = Online, false = Offline
+
+    function updateServerStatus() {
+        const status = document.getElementById("server-status");
+        const playerCount = document.getElementById("player-count");
+        const button = document.getElementById("status-button");
+
+        // Clear any existing classes
+        status.classList.remove("online", "offline");
+        button.classList.remove("online", "offline");
+
+        if (SERVER_ONLINE) {
+            status.innerHTML = "Online";
+            status.classList.add("online");
+
+            // Hide player count
+            playerCount.innerHTML = "";
+
+            button.classList.add("online");
+            button.innerHTML = "Spil Nu";
+            button.href = "https://cfx.re/join/ovzbz7";
+        } else {
+            status.innerHTML = "Offline";
+            status.classList.add("offline");
+
+            playerCount.innerHTML = "";
+
+            button.classList.add("offline");
+            button.innerHTML = "Utilgængelig";
+            button.href = "#";
         }
-        fetchServerStatus();
-    </script>
+    }
+
+    updateServerStatus();
+</script>
     <script src="assets/js/jquery.min.js"></script>
     <script src="assets/js/jquery.dropotron.min.js"></script>
     <script src="assets/js/jquery.scrolly.min.js"></script>
