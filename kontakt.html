@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#030812">
+  <title>Kontakt - EES FivePD</title>
+  <link rel="icon" type="image/png" sizes="96x96" href="assets/img/icon.png">
+  <link rel="stylesheet" href="assets/css/icons.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="bg" aria-hidden="true" style="background-image:url('assets/img/kontakt.jpg')"></div>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="index.html">EES FivePD</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Åbn menu"><span></span><span></span><span></span></button>
+    <nav class="site-nav" id="menu">
+      <ul>
+        <li><a href="index.html">Hjem</a></li>
+        <li><a href="getting-started.html">Kom godt igang</a></li>
+        <li><a href="afdelinger.html">Afdelinger</a></li>
+        <li><a href="regler.html">Regler</a></li>
+        <li><a href="server.html">Server Status</a></li>
+        <li><a href="about.html">Om os</a></li>
+        <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        <li><a class="join" href="https://discord.gg/Sg6xEbeJXV">Join Discord</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="narrow">
+<section class="panel">
+  <h1 class="center">Kontakt Os</h1>
+  <form class="form" data-channel="https://discord.com/channels/1263538289185394808/1263577630456811520">
+    <label for="name">Navn</label>
+    <input type="text" id="name" name="name" autocomplete="name" required>
+    <label for="email">E-mail</label>
+    <input type="email" id="email" name="email" autocomplete="email" required>
+    <label for="subject">Emne</label>
+    <input type="text" id="subject" name="subject" required>
+    <label for="message">Besked</label>
+    <textarea id="message" name="message" required></textarea>
+    <button class="btn" type="submit">Brug Discord</button>
+    <p class="note" role="status"></p>
+  </form>
+  <p class="center">Opret en Help &amp; Support Ticket via: <a href="https://discord.gg/Sg6xEbeJXV" target="_blank" rel="noopener">Discord</a></p>
+</section>
+</div>
+</main>
+
+<footer class="site-footer">
+  <ul class="icons">
+    <li><a href="https://discord.gg/Sg6xEbeJXV" aria-label="Discord"><i class="fab fa-discord"></i></a></li>
+    <li><a href="https://paypal.me/eesfivepd" aria-label="PayPal" target="_blank" rel="noopener"><i class="fab fa-paypal"></i></a></li>
+  </ul>
+  <p>&copy; 2025 EES FivePD. Alle rettigheder forbeholdes</p>
+</footer>
+
+<button class="to-top" type="button" aria-label="Tilbage til toppen" hidden>↑</button>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

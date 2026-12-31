@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#030812">
+  <title>FivePD Guide - EES FivePD</title>
+  <link rel="icon" type="image/png" sizes="96x96" href="assets/img/icon.png">
+  <link rel="stylesheet" href="assets/css/icons.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="bg" aria-hidden="true" style="background-image:url('assets/img/banner_noblure.jpg')"></div>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="index.html">EES FivePD</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Åbn menu"><span></span><span></span><span></span></button>
+    <nav class="site-nav" id="menu">
+      <ul>
+        <li><a href="index.html">Hjem</a></li>
+        <li><a href="getting-started.html" aria-current="page">Kom godt igang</a></li>
+        <li><a href="afdelinger.html">Afdelinger</a></li>
+        <li><a href="regler.html">Regler</a></li>
+        <li><a href="server.html">Server Status</a></li>
+        <li><a href="about.html">Om os</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a class="join" href="https://discord.gg/Sg6xEbeJXV">Join Discord</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="panel">
+<div class="center"><img src="assets/img/fivepdwhite.jpg" alt="FivePD" width="260" height="62" style="margin:0 auto 14px"></div>
+<h2>Hvad er FivePD?</h2>
+<p>
+            ​FivePD er en spændende multiplayer-lovhåndhævelsesmod til FiveM, inspireret af den populære singleplayer-mod 
+            <a href="https://www.lcpdfr.com/" rel="noopener" target="_blank">LSPD:FR</a>. Mod'en giver spillere mulighed for at opleve spændingen ved at være politibetjent i et samarbejdsmiljø, perfekt til rollespil og teamwork.
+        </p>
+<p>
+            Uanset om det er patruljering på gaderne, respons på nødsituationer eller jagt på mistænkte, leverer FivePD en adrenalinfyldt oplevelse. 
+            Med dynamiske opkald, realistiske missioner og dybdegående tilpasning kan spillerne engagere sig i alt fra trafikstop til arrestationer af AI-kontrollerede mistænkte.
+        </p>
+<p>
+            FivePD fokuserer på samarbejde og strategi. Spillere kan arbejde tæt sammen med holdkammerater for at tackle udfordringer, planlægge operationer og sikre orden på gaderne. 
+            Det er en autentisk og dynamisk politisimulation, der bringer LSPD:FR-oplevelsen ind i en multiplayer-verden.
+        </p>
+<p>
+            Mod'en giver mulighed for både casual og hardcore gameplay, hvor alle kan finde deres rolle som patruljepolitibetjent, specialenhed eller trafikbetjent. 
+            FivePD er et must-try for alle, der elsker politisimulation og realistisk rollespil i GTA V's univers.
+        </p>
+</section>
+<section class="panel">
+<h2>Menuer i spillet</h2>
+<p>Tryk på et billede for at se det stort.</p>
+<div class="gallery">
+  <button type="button"><img src="assets/img/onduty.jpg" alt="Vagtmenu (Duty menu)" loading="lazy"></button>
+  <button type="button"><img src="assets/img/3.jpg" alt="Callout-menu" loading="lazy"></button>
+  <button type="button"><img src="assets/img/menudispatc.jpg" alt="Dispatch-menu" loading="lazy"></button>
+</div>
+</section>
+<section class="panel" id="taster">
+<h3>Keybinds og tips</h3>
+<p>FivePD er en multiplayer-mod til GTA V, der giver dig mulighed for at spille som politibetjent, ankomme til opkald, foretage anholdelser og administrere scener i realtid. Denne guide giver dig en komplet introduktion til kontroller, gameplay og nyttige tips, så du får mest muligt ud af din oplevelse.</p>
+<h3>Vigtige Bemærkninger</h3>
+<ul>
+<li>Du skal være en del af en afdeling for at modtage opkald og åbne visse in-game menuer.</li>
+<li>Nogle FivePD bilfunktioner kræver tilføjelser til vehicles.json filen. Det anbefales, men er ikke påkrævet, at lave nødvendige tilføjelser.</li>
+</ul>
+<h3>Basic Controls</h3>
+<ul>
+<li>F11: Åbn vagtmenu – gå på vagt, heal, skudsikker vest og reload våben</li>
+<li>F1 (vMenu): Serverens primære menu – spillerindstillinger, køretøjsmodifikationer og generelle justeringer</li>
+<li>/pb: Overfaldsalarm</li>
+<li>Y: Accepter opkald eller backup-forespørgsel</li>
+<li>Z: Åbn opkalds-menu – tilknyt spillere til dit callout og anmod om backup (se vigtige bemærkninger ovenfor)</li>
+<li>G: Åbn dispatch og scene management menu – AI Dispatch (indsatsleder, ambulance, brand, vejhjælp), ped-checks, nummerpladeaflæsning, fartzoner og objekter som barrikader og kegler</li>
+<li>X: Åbn ped interaktionsmenu</li>
+<li>O: Sæt waypoint til nærmeste fængselsafleveringspunkt (når der er en arresteret ped i bilen eller kontrolleret af en spiller)</li>
+<li>Hold E i ca. 2 sekunder: Stop ped</li>
+<li>Hold E + sigt: Stop ped</li>
+<li>E: Placer håndjernede ped i bilen (skal være tæt på ped)</li>
+<li>LSHIFT + E: Sæt spike strips ud ved bagagerummet. Tryk igen for at samle dem op</li>
+</ul>
+<h3>Additional Ped Controls</h3>
+<ul>
+<li>U: Placer ped i fængsel (skal være tæt på arresteret ped ved fængselsafleveringspunkt)</li>
+<li>J: Åbn ID-kort panel (efter at have modtaget ped's licens)</li>
+</ul>
+<h3>Vehicle Controls</h3>
+<ul>
+<li>B: Åbn MDT</li>
+<li>LSHIFT: Blip bilen foran dig. Brug lys for at starte trafikstop. Hold for 3 sekunder for at annullere</li>
+<li>F9: Toggle ALPR</li>
+<li>X: Åbn trafikstop positioneringsmenu</li>
+<li>LCTRL: Aktivér/deaktivér cruise control (skal aktiveres i vagtmenuen først)</li>
+<li>NUM PLUS: Øg hastighed</li>
+<li>NUM MINUS: Sænk hastighed</li>
+</ul>
+<h3>Chat Commands</h3>
+<ul>
+<li>Tilgængelig for alle:</li>
+<li>/fdv - Slet nærmeste eller nuværende bil (inkl. peds og blips)</li>
+<li>/cped - Bær en person, brug igen for at sætte personen ned</li>
+<li>/drag - Træk en spiller (kun med tilladelse eller RP-begrundelse, ingen trolling)</li>
+<li>/fdp - Slet nærmeste ped</li>
+<li>/fdo - Slet nærmeste FivePD objekt</li>
+</ul>
+<h3>Services</h3>
+<ul>
+<li>Ambulance og brandvæsen: Forsøger at genoplive alle døde peds inden for 50m radius</li>
+<li>Air ambulance: Højere chance for genoplivning</li>
+<li>Coroner og animal control: Fjerner alle døde peds/animals inden for 50m radius</li>
+<li>Tow truck: Tager nærmeste bil væk (on foot) eller bilen foran dig (i MDT)</li>
+<li>Mechanic: Reparerer valgt bil</li>
+<li>Prison transport: Transporterer op til 2 arresterede peds (i MDT) eller nærmeste ped (on foot)</li>
+<li>Taxi: Henter nærmeste ped</li>
+</ul>
+<h3>Blue Station Markers</h3>
+<ul>
+<li>Du kan sætte håndjernede peds i fængsel ved de blå station markers på kortet.</li>
+<li>Disse vises kun, når en arresteret ped er i bilen eller kontrolleret af en spiller.</li>
+</ul>
+</section>
+</main>
+
+<footer class="site-footer">
+  <ul class="icons">
+    <li><a href="https://discord.gg/Sg6xEbeJXV" aria-label="Discord"><i class="fab fa-discord"></i></a></li>
+    <li><a href="https://paypal.me/eesfivepd" aria-label="PayPal" target="_blank" rel="noopener"><i class="fab fa-paypal"></i></a></li>
+  </ul>
+  <p>&copy; 2025 EES FivePD. Alle rettigheder forbeholdes</p>
+</footer>
+
+<button class="to-top" type="button" aria-label="Tilbage til toppen" hidden>↑</button>
+<dialog class="lightbox"><button type="button" aria-label="Luk">✕</button><img alt=""></dialog>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

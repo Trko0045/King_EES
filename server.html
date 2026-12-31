@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#030812">
+  <title>EES FivePD - Server Status</title>
+  <link rel="icon" type="image/png" sizes="96x96" href="assets/img/icon.png">
+  <link rel="stylesheet" href="assets/css/icons.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="bg" aria-hidden="true" style="background-image:url('assets/img/bannerstatus_poster.jpg')"><video muted loop playsinline preload="none" data-src="assets/video/bannerstatus.mp4"></video></div>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="index.html">EES FivePD</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Åbn menu"><span></span><span></span><span></span></button>
+    <nav class="site-nav" id="menu">
+      <ul>
+        <li><a href="index.html">Hjem</a></li>
+        <li><a href="getting-started.html">Kom godt igang</a></li>
+        <li><a href="afdelinger.html">Afdelinger</a></li>
+        <li><a href="regler.html">Regler</a></li>
+        <li><a href="server.html" aria-current="page">Server Status</a></li>
+        <li><a href="about.html">Om os</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a class="join" href="https://discord.gg/Sg6xEbeJXV">Join Discord</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="panel status-box">
+  <h1>Server Status</h1>
+  <p>Live status for EES FivePD server</p>
+  <img src="assets/img/server_icon.png" alt="Server Icon">
+  <div class="status" id="server-status">Checking...</div>
+  <a class="btn" id="status-button" href="https://cfx.re/join/ovzbz7">Spil Nu</a>
+</section>
+</main>
+
+<footer class="site-footer">
+  <ul class="icons">
+    <li><a href="https://discord.gg/Sg6xEbeJXV" aria-label="Discord"><i class="fab fa-discord"></i></a></li>
+    <li><a href="https://paypal.me/eesfivepd" aria-label="PayPal" target="_blank" rel="noopener"><i class="fab fa-paypal"></i></a></li>
+  </ul>
+  <p>&copy; 2025 EES FivePD. Alle rettigheder forbeholdes</p>
+</footer>
+
+<button class="to-top" type="button" aria-label="Tilbage til toppen" hidden>↑</button>
+<script>
+  // Skift server-status her: true = Online, false = Offline
+  const SERVER_ONLINE = true;
+  const status = document.getElementById("server-status");
+  const button = document.getElementById("status-button");
+  status.textContent = SERVER_ONLINE ? "Online" : "Offline";
+  status.classList.add(SERVER_ONLINE ? "online" : "offline");
+  if (!SERVER_ONLINE) {
+    button.textContent = "Utilgængelig";
+    button.removeAttribute("href");
+    button.classList.add("alt");
+  }
+</script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
