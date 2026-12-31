@@ -10,25 +10,6 @@ Hjemmesiden for **EES FivePD**, et dansk beredskabsfællesskab på FiveM med Fiv
 - [Afdelinger, jobs og kommandoer](https://www.eesfivepd.dk/afdelinger.html)
 - [Fællesskabsregler](https://www.eesfivepd.dk/regler.html)
 
-## Mapper
-
-| Mappe | Indhold |
-|---|---|
-| `public/` | Selve hjemmesiden (HTML, CSS og JavaScript) |
-| `private/` | Originale billeder og videoer. Vises ikke på hjemmesiden |
-| `.github/workflows/` | Udgiver `public/` til GitHub Pages ved push til `main` |
-
-## Kør siden lokalt
-
-```
-cd public
-python -m http.server 8000
-```
-
-Åbn derefter http://localhost:8000
-
-## Fejl eller forslag?
-
 Skriv til os på [Discord](https://discord.gg/Sg6xEbeJXV).
 
 ## Lavet af
